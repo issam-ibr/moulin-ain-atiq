@@ -42,7 +42,7 @@ export default function Process() {
         <div className="relative max-w-4xl mx-auto">
           {/* Animated vertical line — desktop: center, mobile: left */}
           <div
-            className="absolute top-0 bottom-0 w-0.5"
+            className="absolute top-0 bottom-0 w-0.5 lg:hidden"
             style={{ background: "#E5E7EB", left: "28px" }}
           >
             <motion.div
